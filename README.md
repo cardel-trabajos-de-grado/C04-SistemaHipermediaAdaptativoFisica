@@ -21,11 +21,11 @@ Un artículo de los autores sobre el trabajo describe la aplicación construida.
 
 ## Qué contiene este repositorio
 
-El código de la aplicación descrita en el artículo no está aquí. El repositorio guarda la plantilla de Laravel 5.0, con dos commits de marzo de 2018 en `master`. Lo propio del trabajo se reduce a los datos de conexión de `.env.example` y a un comentario de prueba en `app/Http/routes.php`.
+La rama [`avance-mayo-2018`](https://github.com/cardel-trabajos-de-grado/C04-SistemaHipermediaAdaptativoFisica/tree/avance-mayo-2018) guarda el código más completo que se conserva, del 15 de mayo de 2018. Trae el ingreso con tres roles (administrador, docente y estudiante), el registro de usuarios y docentes, la edición del perfil y las tablas de temas y cuestionarios.
 
-Las ramas `desarrollador-Natalia` y `desarrollador-Sebastian` solo cambian comentarios de prueba en `app/Http/routes.php` y `app/User.php`.
+La rama `master` guarda la plantilla de Laravel 5.0, con dos commits de marzo de 2018. Las ramas `desarrollador-Natalia` y `desarrollador-Sebastian` solo cambian comentarios de prueba en `app/Http/routes.php` y `app/User.php`.
 
-La plantilla trae la página de bienvenida, el registro, el ingreso y la recuperación de contraseña. No hay unidades de física, prueba de estilo cognitivo ni navegación adaptativa.
+Ninguna rama trae las unidades de física, la prueba de estilo cognitivo ni la navegación adaptativa que describe el artículo.
 
 ## Tecnologías
 
