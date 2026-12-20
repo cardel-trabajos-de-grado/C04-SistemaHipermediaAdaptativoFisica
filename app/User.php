@@ -1,5 +1,5 @@
 <?php namespace App;
-
+//Ejemplo rama Sebastian
 use Illuminate\Auth\Authenticatable;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Auth\Passwords\CanResetPassword;
@@ -22,7 +22,7 @@ class User extends Model implements AuthenticatableContract, CanResetPasswordCon
 	 *
 	 * @var array
 	 */
-	protected $fillable = ['name', 'email', 'password'];
+	protected $fillable = ['name', 'email', 'password', 'image'];
 
 	/**
 	 * The attributes excluded from the model's JSON form.
@@ -30,5 +30,17 @@ class User extends Model implements AuthenticatableContract, CanResetPasswordCon
 	 * @var array
 	 */
 	protected $hidden = ['password', 'remember_token'];
+
+	public function administrator(){
+        return $this->hasOne('App\Administrator');
+    }
+
+    public function teacher(){
+        return $this->hasOne('App\Teacher');
+    }
+
+    public function student(){
+        return $this->hasOne('App\Student');
+    }
 
 }

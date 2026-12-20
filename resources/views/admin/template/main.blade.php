@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<title>@yield('title') | Panel de Administración </title>
+	<link rel="stylesheet" type="text/css" href="{{ asset('plugins/bootstrap/css/bootstrap.css') }}">
+</head>
+<body>
+	@include('admin.template.partials.nav')
+	<section>
+		@yield('content')
+	</section>
+	<script type="text/javascript" src="{{ asset('plugins/bootstrap/js/bootstrap.js') }}"></script>
+	<script type="text/javascript" src="{{ asset('plugins/jquery/js/jquery.js') }}"></script>
+</body>
+</html>

@@ -1,1 +1,1 @@
-Click here to reset your password: {{ url('password/reset/'.$token) }}
+Click para cambiar tu contraseña: {{ url('password/reset/'.$token) }}

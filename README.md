@@ -2,7 +2,7 @@
 
 **Página del trabajo:** https://cardel.github.io/trabajos/c04.html
 
-Proyecto inicial en Laravel de una aplicación web para apoyar la enseñanza de física en grado 10°.
+Avance en Laravel de una aplicación web para apoyar la enseñanza de física en grado 10°.
 
 | Dato | Detalle |
 |---|---|
@@ -21,11 +21,18 @@ Un artículo de los autores sobre el trabajo describe la aplicación construida.
 
 ## Qué contiene este repositorio
 
-El código de la aplicación descrita en el artículo no está aquí. El repositorio guarda la plantilla de Laravel 5.0, con dos commits de marzo de 2018 en `master`. Lo propio del trabajo se reduce a los datos de conexión de `.env.example` y a un comentario de prueba en `app/Http/routes.php`.
+Esta rama guarda el código de la aplicación al 15 de mayo de 2018, cuando los autores la llamaban Fisimática. La rama [`master`](https://github.com/cardel-trabajos-de-grado/C04-SistemaHipermediaAdaptativoFisica/tree/master) guarda la plantilla inicial.
 
-Las ramas `desarrollador-Natalia` y `desarrollador-Sebastian` solo cambian comentarios de prueba en `app/Http/routes.php` y `app/User.php`.
+| Parte | Estado |
+|---|---|
+| Página de inicio, registro e ingreso | Con código |
+| Roles de administrador, docente y estudiante, con rutas restringidas | Con código |
+| Registro de docentes y edición del perfil | Con código |
+| Recuperación de la contraseña por correo | Con código |
+| Temas y cuestionarios | Solo las tablas y los modelos |
+| Unidades de física, prueba de estilo cognitivo y navegación adaptativa | No están |
 
-La plantilla trae la página de bienvenida, el registro, el ingreso y la recuperación de contraseña. No hay unidades de física, prueba de estilo cognitivo ni navegación adaptativa.
+Antes de publicarla se quitaron las fotos de perfil, el archivo `.env` y los íconos de la página, y el correo de envío de `config/mail.php` se cambió por uno de ejemplo. Por eso la página de inicio se ve sin imágenes.
 
 ## Tecnologías
 
@@ -35,9 +42,9 @@ PHP, Laravel 5.0 y Bootstrap. La conexión por defecto es MySQL.
 
 | Ruta | Contenido |
 |---|---|
-| `app/Http/` | Rutas y controladores de la plantilla |
-| `resources/views/` | Vistas de bienvenida, inicio e ingreso |
-| `database/migrations/` | Tablas de usuarios y de recuperación de contraseñas |
+| `app/Http/` | Rutas, controladores y control de acceso por rol |
+| `resources/views/` | Vistas de inicio, administrador, docente y estudiante |
+| `database/migrations/` | Tablas de usuarios, roles, temas y cuestionarios |
 | `config/` | Configuración de Laravel |
 
 ## Cómo ejecutarlo
@@ -45,8 +52,8 @@ PHP, Laravel 5.0 y Bootstrap. La conexión por defecto es MySQL.
 Los pasos salen del código y no se volvieron a probar.
 
 1. Instalar Composer, MySQL y una versión de PHP compatible con Laravel 5.0, con las extensiones `mbstring`, `mcrypt` y `openssl`. El mínimo declarado es PHP 5.4.
-2. Ejecutar `composer install` y copiar `.env.example` como `.env`.
-3. Crear la base de datos `sistemahipermedia_fisica` y ajustar la conexión en `.env`.
+2. Ejecutar `composer install` y crear un archivo `.env` con `APP_KEY` y los datos de la base y del correo.
+3. Crear una base de datos vacía y escribir su conexión en `.env`.
 4. Ejecutar `php artisan key:generate`, `php artisan migrate` y `php artisan serve`.
 
 ## Resultados

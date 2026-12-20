@@ -1,0 +1,112 @@
+.colorInicio{
+	background-color:#00ADB3;
+}
+
+nav.navbar{
+  background-color: #2C3E50;
+}
+
+button .navbar-toggler{
+  color: #fff;
+}
+
+nav.navbar .navbar-brand {
+  color: #fff;
+  font-size: 2.1em;
+  /*font-family:'Claphappy';*/
+
+}
+
+nav.navbar .navbar-brand:hover{
+  color: #fff;
+}
+form {
+  width: 80%;
+  margin: 0 auto;
+  text-align:
+}
+
+.right{
+    float: right;
+    
+}
+nav.navbar ul li {
+  font-size: 1.2em;
+  /*font-family: 'Claphappy';*/
+}
+
+nav.navbar .navbar-nav li.nav-item a.nav-link {
+  color: #fff;
+}
+
+nav.navbar .navbar-nav li.nav-item a.nav-link:hover {
+  color: #18BC9C;
+}
+
+nav.navbar .navbar-nav li.nav-item a.nav-link.active {
+  color: #18BC9C;
+}
+
+header.bg-primary {
+  background-color: #18BC9C !important;
+}
+
+.copyright {
+  background-color: #1a252f;
+}
+
+.modal-content {
+padding: 1em;
+margin: 1em;
+box-shadow: .25em .25em 0 #ccc;
+}
+ 
+#drag-drop {
+height: 8em;
+width: 8em;
+background-color: #ccc;
+border-radius: 4em;
+text-align: center;
+color: white;
+position: relative;
+margin: 0 auto 1em;
+background-image: url("/images/usuarios/iconoVacio.png");
+height: 110px;
+width: 110px;
+margin: auto;
+background-size: cover;
+background-position: center;
+}
+
+ 
+input[type="file"] {
+height: 10em;
+opacity: 0;
+position: absolute;
+top: 0;
+left: 0;
+width: 100%; 
+}
+ 
+#drag-drop:hover, input[type="file"]:hover {
+background-color: #00ADB3;
+cursor: pointer;
+}
+ 
+ #add, #add1{
+  background-color: #00ADB3;
+ }
+
+#add:hover{
+  opacity: 0.7;
+ }
+
+ #add1:hover{
+  opacity: 0.7;
+ }
+  #error{
+  display: none;
+ }
+ #errorLogin{
+  display: none;
+ }
